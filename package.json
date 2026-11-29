@@ -1,0 +1,12 @@
+{
+  "name": "signal-hr-deepfake-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сигнал — учебный тренажёр для HR малого бизнеса: распознавание признаков подмены на онлайн-собеседовании (синтетические данные)",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}

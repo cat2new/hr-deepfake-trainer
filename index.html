@@ -1,9 +1,13 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Сигнал — учебный тренажёр для HR малого бизнеса: распознавание признаков подмены личности на онлайн-собеседовании. Синтетические данные.">
 <title>Сигнал — видеопрактикум для HR</title><link rel="stylesheet" href="style.css"></head>
 <body><header><div class="brand"><span class="mark" aria-hidden="true">◉</span> Сигнал</div><div>Практикум для HR</div></header>
-<main><p class="eyebrow">Безопасный найм</p><h1 tabindex="-1">Собеседование под наблюдением</h1><p id="intro">Посмотрите учебный звонок, оцените признаки подмены и выберите следующий шаг.</p>
-<div id="progress" aria-label="Ход занятия"></div><section id="app"></section></main>
-<footer>Команда 3 · KIB-03 <span>Учебные сцены с вымышленными персонажами</span></footer>
-<noscript>Включите JavaScript в браузере, чтобы пройти квиз.</noscript><script src="app.js"></script></body></html>
+<main><p class="eyebrow">Безопасный найм</p><h1 tabindex="-1">Собеседование под наблюдением</h1><p id="intro"></p>
+<div id="progress" aria-label="Ход занятия"></div><section id="app" aria-live="polite"></section>
+<noscript><p>Включите JavaScript в браузере, чтобы пройти практикум.</p></noscript></main>
+<footer>Команда 3 · KIB-03 <span>Учебные сцены с вымышленными персонажами и синтетическими голосами</span></footer>
+<script src="cases.js"></script><script src="logic.js"></script><script src="app.js"></script></body></html>
